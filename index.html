@@ -1,81 +1,130 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-mode="dark">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Turvonex | Shafin Ahshan (Rafi)</title>
-  <meta name="description" content="Turvonex is the portfolio of Shafin Ahshan (Rafi), a CSE student at CUET focused on backend development.">
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shafin Ahshan Rafi | Backend Developer, Turvonex</title>
+<meta name="description" content="Portfolio of Shafin Ahshan Rafi, backend developer and founder of Turvonex.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#hero">Turvonex</a>
-    <nav aria-label="Main">
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+<div class="wrap">
+<header>
+  <a class="brand" href="#hero">Turvonex</a>
+  <div class="tools">
+    <button class="tbtn" id="theme" type="button" aria-label="Switch colour theme"><svg class="i" aria-hidden="true" viewBox="0 0 24 24" id="theme-icon"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span id="theme-label">Dark</span></button>
+    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false"><svg class="i" aria-hidden="true" style="width:32px;height:32px" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </div>
+  <nav class="menu" id="menu" aria-label="Main"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+</header>
 
-  <main>
-    <section id="hero">
-      <p class="eyebrow">Shafin Ahshan (Rafi)</p>
-      <h1>Turvonex</h1>
-      <!-- Draft tagline: Rafi to confirm -->
-      <p class="lead">Building backend systems, one stack at a time.</p>
-      <div class="actions">
-        <a class="button primary" href="#projects">See projects</a>
-        <a class="button" href="#contact">Get in touch</a>
-      </div>
-    </section>
+<section id="hero">
+  <img class="photo" src="profile.jpg" alt="Portrait of Shafin Ahshan Rafi" width="240" height="240">
+  <p class="hello">Hello, I'm</p>
+  <h1>Shafin Ahshan Rafi</h1>
+  <p class="role">Backend Developer &amp; Founder of Turvonex</p>
+  <p class="tag">I build the parts of software you never see: APIs, queues and the infrastructure behind them.</p>
+  <div class="cta"><a class="pill" href="#projects">View Projects</a><a class="pill fill" href="#contact">Contact Info</a></div>
+  <div class="socials">
+    <a href="https://www.linkedin.com/in/shafinahshan/" aria-label="LinkedIn"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+    <a href="https://github.com/shafinahshan-beep" aria-label="GitHub"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
+    <a href="mailto:shafinahshan@gmail.com" aria-label="Email"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg></a>
+  </div>
+</section>
 
-    <section id="about">
-      <h2>About</h2>
-      <!-- Draft copy: Rafi to confirm -->
-      <p>I'm Rafi (Shafin Ahshan), a Computer Science and Engineering student at CUET in Chittagong. I'm focused on backend development with Node.js and Express, and I like turning ideas into working products.</p>
-    </section>
+<section id="about">
+  <p class="eyebrow">Get To Know More</p>
+  <h2>About Me</h2>
+  <div class="duo">
+    <div class="card info" id="experience"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.500-9"/></svg><h3>Experience</h3><p>Backend Developer</p></div>
+    <div class="card info"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5z"/><path d="M6 12v5c3 2.500 9 2.500 12 0v-5"/></svg><h3>Education</h3><p>Ideal School and College<br>Dhaka College<br>Chittagong University of Engineering and Technology</p></div>
+  </div>
+  <p class="about-text">I'm a backend developer and a CSE student who likes understanding how systems really work under the hood. I build with Node.js and Express, care about systems that stay fast and clear as they grow, and I'm currently working on BackStack, a community for backend developers. I started Turvonex to build things like it.</p>
+</section>
 
-    <section id="projects">
-      <h2>Projects</h2>
-      <article class="card" id="backstack">
-        <div class="card-head">
-          <h3>BackStack</h3>
-          <span class="badge">Under development</span>
-        </div>
-        <p>A community for backend developers, currently in progress. The plan: curated learning materials, tasks solved in a sliding-window terminal, and peer review of shared work.</p>
-      </article>
-    </section>
+<section id="skills">
+  <p class="eyebrow">Explore My</p>
+  <h2>Skills</h2>
+  <div class="card skillbox"><h3>Languages &amp; Databases</h3><div class="skills">
+    <div class="sk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.500 3.200 3.200L17 9" stroke="var(--surface)" fill="none" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>TypeScript</b><small>Language</small></div></div>
+    <div class="sk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.500 3.200 3.200L17 9" stroke="var(--surface)" fill="none" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>JavaScript</b><small>Language</small></div></div>
+    <div class="sk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.500 3.200 3.200L17 9" stroke="var(--surface)" fill="none" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Python</b><small>Language</small></div></div>
+    <div class="sk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.500 3.200 3.200L17 9" stroke="var(--surface)" fill="none" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Dart</b><small>Language</small></div></div>
+    <div class="sk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.500 3.200 3.200L17 9" stroke="var(--surface)" fill="none" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>C / C++</b><small>Language</small></div></div>
+    <div class="sk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.500 3.200 3.200L17 9" stroke="var(--surface)" fill="none" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>PostgreSQL</b><small>Database</small></div></div>
+    <div class="sk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.500 3.200 3.200L17 9" stroke="var(--surface)" fill="none" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Redis</b><small>Database</small></div></div>
+  </div></div>
+  <div class="card skillbox"><h3>Backend &amp; Infrastructure</h3><div class="skills">
+    <div class="sk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.500 3.200 3.200L17 9" stroke="var(--surface)" fill="none" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Node.js</b><small>Backend</small></div></div>
+    <div class="sk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.500 3.200 3.200L17 9" stroke="var(--surface)" fill="none" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Express</b><small>Backend</small></div></div>
+    <div class="sk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.500 3.200 3.200L17 9" stroke="var(--surface)" fill="none" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>REST API</b><small>Backend</small></div></div>
+    <div class="sk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.500 3.200 3.200L17 9" stroke="var(--surface)" fill="none" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>API Gateway</b><small>Architecture</small></div></div>
+    <div class="sk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.500 3.200 3.200L17 9" stroke="var(--surface)" fill="none" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>WebSockets</b><small>Real-Time</small></div></div>
+    <div class="sk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.500 3.200 3.200L17 9" stroke="var(--surface)" fill="none" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>BullMQ</b><small>Job Queues</small></div></div>
+    <div class="sk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.500 3.200 3.200L17 9" stroke="var(--surface)" fill="none" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>RabbitMQ</b><small>Messaging</small></div></div>
+    <div class="sk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.500 3.200 3.200L17 9" stroke="var(--surface)" fill="none" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>AWS</b><small>Cloud</small></div></div>
+  </div></div>
+  <div class="card skillbox"><h3>Tools &amp; DevOps</h3><div class="skills">
+    <div class="sk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.500 3.200 3.200L17 9" stroke="var(--surface)" fill="none" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Docker</b><small>Containers</small></div></div>
+    <div class="sk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.500 3.200 3.200L17 9" stroke="var(--surface)" fill="none" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Docker Compose</b><small>Orchestration</small></div></div>
+    <div class="sk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.500 3.200 3.200L17 9" stroke="var(--surface)" fill="none" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Git</b><small>Version Control</small></div></div>
+    <div class="sk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.500 3.200 3.200L17 9" stroke="var(--surface)" fill="none" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>GitHub</b><small>Collaboration</small></div></div>
+  </div></div>
+</section>
 
-    <section id="skills">
-      <h2>Skills</h2>
-      <!-- Only what Rafi has stated; he confirms the list -->
-      <div class="skill-groups">
-        <div>
-          <h3>Languages</h3>
-          <ul><li>JavaScript</li></ul>
-        </div>
-        <div>
-          <h3>Backend</h3>
-          <ul><li>Node.js</li><li>Express</li></ul>
-        </div>
-      </div>
-    </section>
+<section id="projects">
+  <p class="eyebrow">Browse My Recent</p>
+  <h2>Projects</h2>
+  <div class="duo">
+    <article class="card proj" id="backstack">
+      <div class="diagram">project diagram goes here</div>
+      <span class="status">Under development</span>
+      <h3>BackStack: A Community for Backend Developers</h3>
+      <p>A place to learn backend and build in public. Currently in progress.</p>
+      <span class="lbl">Planned</span>
+      <ul><li>Curated backend learning materials.</li><li>Tasks solved live in a sliding-window terminal.</li><li>Share your work and get it reviewed, like on GitHub.</li></ul>
+      <span class="pill off" aria-disabled="true">GitHub · coming soon</span>
+    </article>
+    <article class="card proj ghost">
+      <div class="diagram">project diagram goes here</div>
+      <span class="status soft">Placeholder</span>
+      <h3>Second main project</h3>
+      <p>Room for another big project. Tell me which one and I'll fill this in.</p>
+      <span class="pill off" aria-disabled="true">GitHub</span>
+    </article>
+  </div>
+  <div class="others">
+    <h3>Other Projects</h3>
+    <div class="row"><span><b>Project name</b> · one-line description</span><span class="status soft">Placeholder</span></div>
+    <div class="row"><span><b>Project name</b> · one-line description</span><span class="status soft">Placeholder</span></div>
+    
+  </div>
+</section>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>Open to internships and collaboration.</p>
-      <ul class="contact-list">
-        <li><a class="contact-link" href="mailto:shafinahshan@gmail.com">shafinahshan@gmail.com</a></li>
-        <li><a class="contact-link" href="https://github.com/shafinahshan-beep">GitHub</a></li>
-        <li><a class="contact-link" href="https://www.linkedin.com/in/shafinahshan/">LinkedIn</a></li>
-      </ul>
-    </section>
-  </main>
+<section id="contact">
+  <p class="eyebrow">Wanna Stay in Touch?</p>
+  <h2>Contact Me</h2>
+  <div class="card">
+    <ul class="contact-list">
+      <li><span class="ic"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><time data-tz="Asia/Dhaka">Dhaka, Bangladesh (UTC+6)</time></li>
+      <li><span class="ic"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg></span><a href="mailto:shafinahshan@gmail.com">shafinahshan@gmail.com</a></li>
+      <li><span class="ic"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></span><a href="https://github.com/shafinahshan-beep">shafinahshan-beep</a></li>
+      <li><span class="ic"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></span><a href="https://www.linkedin.com/in/shafinahshan/">in/shafinahshan</a></li>
+    </ul>
+  </div>
+</section>
 
-  <footer class="site-footer">
-    <p>&copy; 2026 Turvonex</p>
-  </footer>
+<footer>
+  <nav aria-label="Footer"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  <p>&copy; 2026 Turvonex. All rights reserved.</p>
+</footer>
+</div>
+
+
+<script src="script.js" defer></script>
+<script src="clock.js" defer></script>
 </body>
 </html>

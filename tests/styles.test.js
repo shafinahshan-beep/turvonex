@@ -43,3 +43,15 @@ test('fade-in only applies when JS has added the .js class', () => {
 test('sections have scroll-margin-top so anchor jumps clear the sticky header', () => {
   assert.match(css, /section[^{]*\{[^}]*scroll-margin-top:\s*\d/);
 });
+
+test('has a light theme through [data-mode="light"] variables', () => {
+  assert.match(css, /\[data-mode="light"\]\s*\{[^}]*--bg:\s*#/);
+});
+
+test('uses Poppins', () => {
+  assert.match(css, /--font:\s*"Poppins"/);
+});
+
+test('profile photo is a circle', () => {
+  assert.match(css, /\.photo\s*\{[^}]*border-radius:\s*50%/);
+});
