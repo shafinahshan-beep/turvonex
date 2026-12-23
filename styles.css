@@ -89,3 +89,6 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 #diagram-body img{width:100%;height:auto;display:block;border-radius:16px}
 .dlg-note{margin-top:12px;text-align:center;font-size:.9rem}
 .dlg-note a{color:var(--strong)}
+
+.brand{display:inline-flex;align-items:center;gap:10px}
+.logo{width:38px;height:38px;flex:none}
