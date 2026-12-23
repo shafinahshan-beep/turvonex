@@ -80,13 +80,18 @@
   <h2>Projects</h2>
   <div class="duo">
     <article class="card proj" id="backstack">
-      <div class="diagram">project diagram goes here</div>
+      <div class="diagram flow">
+        <img src="backstack-architecture.png" alt="BackStack architecture: a learner visits the web app (landing page, lab, course and session client), which calls an Express API with lab, progress, onboarding and auth services backed by one schema and database, plus shared account contracts and a challenges module with definitions, a lab CLI runner and a challenge engine." width="1227" height="1132" loading="lazy">
+      </div>
       <span class="status">Under development</span>
       <h3>BackStack: A Community for Backend Developers</h3>
       <p>A place to learn backend and build in public. Currently in progress.</p>
       <span class="lbl">Planned</span>
       <ul><li>Curated backend learning materials.</li><li>Tasks solved live in a sliding-window terminal.</li><li>Share your work and get it reviewed, like on GitHub.</li></ul>
-      <a class="pill" href="https://github.com/Torvunex/BackStack" target="_blank" rel="noopener">GitHub</a>
+      <div class="actions">
+        <button class="pill" id="diagram-open" type="button">View diagram</button>
+        <a class="pill" href="https://github.com/Torvunex/BackStack" target="_blank" rel="noopener">GitHub</a>
+      </div>
     </article>
     <article class="card proj ghost">
       <div class="diagram">project diagram goes here</div>
@@ -123,6 +128,17 @@
 </footer>
 </div>
 
+
+<dialog id="diagram-dialog" aria-labelledby="diagram-heading">
+  <div class="dlg-head">
+    <h3 id="diagram-heading">BackStack architecture</h3>
+    <button class="pill" id="diagram-close" type="button">Close</button>
+  </div>
+  <div id="diagram-body">
+    <img src="backstack-architecture.png" alt="BackStack architecture: a learner visits the web app (landing page, lab, course and session client), which calls an Express API with lab, progress, onboarding and auth services backed by one schema and database, plus shared account contracts and a challenges module with definitions, a lab CLI runner and a challenge engine." width="1227" height="1132">
+    <p class="dlg-note"><a href="backstack-architecture.png" target="_blank" rel="noopener">Open full size</a></p>
+  </div>
+</dialog>
 
 <script src="script.js" defer></script>
 <script src="clock.js" defer></script>

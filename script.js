@@ -1,4 +1,16 @@
 (function () {
+  var openBtn = document.getElementById('diagram-open');
+  var dialog = document.getElementById('diagram-dialog');
+  var closeBtn = document.getElementById('diagram-close');
+  if (!openBtn || !dialog || typeof dialog.showModal !== 'function') return;
+
+  openBtn.addEventListener('click', function () { dialog.showModal(); });
+  if (closeBtn) closeBtn.addEventListener('click', function () { dialog.close(); });
+  dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
+})();
+
+
+(function () {
   var root = document.documentElement;
   var theme = document.getElementById('theme');
   var label = document.getElementById('theme-label');
